@@ -160,3 +160,19 @@ footer h4{color:#fff;margin:0 0 12px;font:700 14px Manrope}footer a{display:bloc
  .mcard{margin:-64px 24px 0;width:auto;padding:28px}
  .mtog{top:14px;bottom:auto}
 }
+
+/* FULL-SCREEN SECTIONS: responsive fixes */
+.fs .wrap{width:100%}
+.fs h2{overflow-wrap:break-word}
+.fs .pr{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.fs .eyebrow::before{margin-right:8px}
+.fs .eyebrow::after{margin-left:8px}
+@media(max-width:700px){
+ .fs{padding:96px 0 72px}
+ .fs .lead{margin:20px auto 28px;font-size:15px}
+ .fs .pr{grid-template-columns:1fr;gap:22px;margin-top:24px}
+ .fs .pr h3{font-size:20px}
+ .fs .eyebrow::before,.fs .eyebrow::after{width:16px}
+ .fs .row{flex-direction:column;align-items:stretch;width:100%}
+ .fs .row .btn{justify-content:center}
+}
